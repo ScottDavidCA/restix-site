@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restix — self-hosted backup console</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 3rem 1.5rem; background: #0d1117; color: #e6edf3;
+         font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; letter-spacing: -.02em; }
+  .lede { color: #9aa4af; margin: 0 0 2rem; }
+  h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: .08em; color: #9aa4af;
+       margin: 2rem 0 .5rem; }
+  p, li { color: #c9d1d9; }
+  code { background: #161b22; padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+  a { color: #58a6ff; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #21262d; color: #8b949e;
+           font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Restix</h1>
+  <p class="lede">A self-hosted backup console for one operator.</p>
+
+  <h2>What it is</h2>
+  <p>Restix schedules and runs encrypted <a href="https://restic.net/">Restic</a> snapshots of folders
+  you choose, and mirrors them when you want a plain 1:1 copy. It shows what ran, what is running and
+  what is next, keeps a durable run record with logs and SHA-256 manifests, and restores single files,
+  folders or whole snapshots.</p>
+
+  <h2>Where it runs</h2>
+  <p>On the owner's own machine, in a single Linux container, reachable only over a private network.
+  There is no hosted service, no account sign-up and no multi-tenant storage. One person, one
+  installation.</p>
+
+  <h2>Google Drive access</h2>
+  <p>Restix can write snapshots to a Google Drive folder using an OAuth client created by the owner.
+  It requests the Drive scope so it can create, read and delete files <em>that it created itself</em>
+  inside one chosen folder. See the <a href="./privacy.html">privacy policy</a> for exactly what is
+  accessed and how it is stored.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:sdc.hebert@gmail.com">sdc.hebert@gmail.com</a></p>
+
+  <footer>Restix is personal software, not a commercial product. This page is its OAuth app homepage.</footer>
+</main>
+</body>
+</html>

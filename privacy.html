@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restix — privacy policy</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 3rem 1.5rem; background: #0d1117; color: #e6edf3;
+         font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; letter-spacing: -.02em; }
+  .lede { color: #9aa4af; margin: 0 0 2rem; }
+  h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: .08em; color: #9aa4af;
+       margin: 2rem 0 .5rem; }
+  p, li { color: #c9d1d9; }
+  code { background: #161b22; padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+  a { color: #58a6ff; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #21262d; color: #8b949e;
+           font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="lede">Restix is personal, single-user software. It has no users other than its owner and
+  no servers of its own that hold your data.</p>
+
+  <h2>What Google data is accessed</h2>
+  <p>When the owner connects Google Drive, Restix requests the
+  <code>https://www.googleapis.com/auth/drive</code> scope. That scope allows reading and writing
+  files in the owner's Drive. In practice Restix only touches one folder chosen at connection time:
+  it creates the Restic repository structure inside it, uploads snapshot data there, lists it to
+  verify and restore, and deletes snapshot files when the owner's retention policy prunes them.</p>
+  <p>Restix does not read, scan, index, copy or analyse any other file in the owner's Drive, and it
+  never requests Gmail, Calendar, Contacts or profile data.</p>
+
+  <h2>How credentials are stored</h2>
+  <p>The OAuth client ID, client secret and refresh token are stored in the owner's own database, on
+  the owner's own machine, encrypted at rest with a key held on that machine. They are never sent to
+  any service other than Google's token endpoint, and they are never included in logs or in error
+  messages shown in the interface.</p>
+
+  <h2>What is shared</h2>
+  <p>Nothing. There is no analytics, no telemetry, no third-party SDK, and no server operated by the
+  author of this software. Backup data goes only where the owner points it: a local folder, a network
+  share, or the owner's own Google Drive.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>Snapshots are kept according to the retention policy the owner sets per job, and pruned by the
+  application. To remove all Google access, the owner can revoke Restix in the Google Account
+  permissions page (<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>),
+  which invalidates the token immediately, and delete the Drive folder Restix created.</p>
+
+  <h2>Limited use</h2>
+  <p>Data obtained through Google APIs is used only to provide the backup and restore function the
+  owner asked for. It is not used for advertising, not sold, and not transferred to anyone else.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:sdc.hebert@gmail.com">sdc.hebert@gmail.com</a></p>
+
+  <footer>Last updated 7 December 2026. <a href="./index.html">Back to Restix</a></footer>
+</main>
+</body>
+</html>
